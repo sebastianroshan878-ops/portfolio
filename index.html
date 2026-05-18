@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio</title>
+
+
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <style>
+
+        body{
+            background-color:#f4f9ff;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        header{
+            background-color:#0a66c2;
+            color:white;
+            padding:60px 20px;
+            text-align:center;
+        }
+
+        .profile-img{
+            width:160px;
+            height:160px;
+            border-radius:50%;
+            border:4px solid white;
+            object-fit:cover;
+        }
+
+        section{
+            padding:50px 0;
+        }
+
+        .card{
+            border:none;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer{
+            background:#0a66c2;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+        <div class="container">
+
+            <a class="navbar-brand"
+               href="#">
+
+               Sebastian Roshan
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#about">
+
+                           About
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#education">
+
+                           Education
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#skills">
+
+                           Skills
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#projects">
+
+                           Projects
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#contact">
+
+                           Contact
+
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Header -->
+
+    <header>
+
+        <img src="photo.jpeg"
+             alt="Profile Photo"
+             class="profile-img mb-3">
+
+        <h1>SEBASTIAN ROSHAN</h1>
+
+        <p>
+            B.Tech Computer Science Student
+        </p>
+
+    </header>
+
+    <!-- About -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <h2 class="text-primary mb-4">
+                About Me
+            </h2>
+
+            <div class="card p-4">
+
+                <p>
+                    Hello, my name is Sebastian Roshan.
+                    I am a B.Tech Computer Science student
+                    interested in programming,
+                    video editing and creative designing.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+
+    <section id="education">
+
+        <div class="container">
+
+            <h2 class="text-primary mb-4">
+                Education
+            </h2>
+
+            <div class="card p-3 mb-3">
+
+                <h5>
+                    B.Tech Computer Science Engineering
+                </h5>
+
+                <p>
+                    Vimal Jyothi Engineering College
+                </p>
+
+                <p>
+                    2023 - 2027
+                </p>
+
+            </div>
+
+            <div class="card p-3">
+
+                <h5>
+                    Higher Secondary Education
+                </h5>
+
+                <p>
+                    Kerala Board
+                </p>
+
+                <p>
+                    2021 - 2023
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+        <div class="container">
+
+            <h2 class="text-primary mb-4">
+                Skills
+            </h2>
+
+            <div class="row g-3">
+
+                <div class="col-md-3">
+
+                    <div class="card p-3 text-center">
+
+                        Python
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card p-3 text-center">
+
+                        Java
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card p-3 text-center">
+
+                        Video Editing
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card p-3 text-center">
+
+                        Poster Designing
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <div class="container">
+
+            <h2 class="text-primary mb-4">
+                Projects
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Project 1 -->
+
+                <div class="col-md-4">
+
+                    <div class="card h-100 p-3">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Smart Visual Shopping
+                            </h5>
+
+                            <p class="card-text">
+
+                                Mini project based on smart shopping
+                                and visual product identification.
+
+                            </p>
+
+                            <button class="btn btn-primary">
+                                View Project
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Project 2 -->
+
+                <div class="col-md-4">
+
+                    <div class="card h-100 p-3">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Poster Designing
+                            </h5>
+
+                            <p class="card-text">
+
+                                Created creative posters using
+                                Canva, Picsart and CapCut.
+
+                            </p>
+
+                            <button class="btn btn-primary">
+                                View Project
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Project 3 -->
+
+                <div class="col-md-4">
+
+                    <div class="card h-100 p-3">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Video Editing
+                            </h5>
+
+                            <p class="card-text">
+
+                                Edited videos with transitions,
+                                effects and creative storytelling.
+
+                            </p>
+
+                            <button class="btn btn-primary">
+                                View Project
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <div class="container">
+
+            <h2 class="text-primary mb-4">
+                Contact
+            </h2>
+
+            <div class="card p-4">
+
+                <p>
+                    <strong>Email:</strong>
+                    sebastianroshan878@gmail.com
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    9778434335
+                </p>
+
+                <p>
+                    <strong>Location:</strong>
+                    Ulikkal, Kannur, Kerala
+                </p>
+
+                <a href="https://www.linkedin.com/in/sebastian-roshan-391904337"
+                   target="_blank"
+                   class="btn btn-primary">
+
+                    Visit LinkedIn
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Sebastian Roshan
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
